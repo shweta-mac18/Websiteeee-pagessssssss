@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Chatbot</title>
+    <link rel="stylesheet" href="{% static 'employee/css/chatbot.css' %}">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="top-header">
+    <h2>HR Assistant</h2>
+    <a href="/" class="back-btn">⬅ Dashboard</a>
+</header>
+
+<!-- ===== Chatbot Section ===== -->
+<div class="chatbot-wrapper">
+
+    <div class="chatbot-container">
+
+        <!-- CHAT WINDOW -->
+        <div class="chat-window" id="chatWindow">
+            <div class="bot-message">
+                👋 Hello Employee! How can I help you today?
+            </div>
+        </div>
+
+        <!-- INPUT AREA -->
+        <div class="chat-input">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message..."
+            >
+            <button id="sendBtn">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="{% static 'employee/js/chatbot.js' %}"></script>
+</body>
+</html>

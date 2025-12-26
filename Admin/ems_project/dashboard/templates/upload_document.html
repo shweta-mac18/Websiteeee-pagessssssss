@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="/static/css/upload_document.css">
+{% endblock %}
+
+{% block content %}
+<div class="upload-container">
+
+    <div class="upload-header">
+        <h2>Upload Document</h2>
+        <p>Select a file and upload it to the system</p>
+    </div>
+
+    <div class="upload-card">
+        <label class="file-label">
+            <input type="file" id="docFile" hidden>
+            <span class="file-btn">Choose File</span>
+            <span id="fileName">No file chosen</span>
+        </label>
+
+        <button class="upload-btn" onclick="uploadDoc()">Upload</button>
+    </div>
+
+</div>
+
+<script src="{% static 'js/upload.js' %}"></script>
+
+<script>
+    const fileInput = document.getElementById("docFile");
+    const fileName = document.getElementById("fileName");
+
+    fileInput.addEventListener("change", () => {
+        fileName.textContent = fileInput.files.length
+            ? fileInput.files[0].name
+            : "No file chosen";
+    });
+</script>
+{% endblock %}

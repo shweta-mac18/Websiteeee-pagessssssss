@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Performance Review</title>
+    <link rel="stylesheet" href="{% static 'employee/css/performance.css' %}">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="page-header">
+    <h2>Monthly Performance of an Employee</h2>
+    <a href="/" class="back-btn">⬅ Dashboard</a>
+</button>
+</header>
+
+<!-- ================= PERFORMANCE TABLE ================= -->
+<section class="performance-section">
+    <table class="performance-table">
+        <thead>
+            <tr>
+                <th>Performance ID</th>
+                <th>Employee ID</th>
+                <th>Attendance ID</th>
+                <th>Task ID</th>
+                <th>Reviewed By</th>
+                <th>Reviewed Date</th>
+                <th>Performance Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>PERF001</td>
+                <td>EMP001</td>
+                <td>ATT123</td>
+                <td>TASK456</td>
+                <td>Manager</td>
+                <td>2025-12-31</td>
+                <td>
+                    <span class="score good">85%</span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>PERF002</td>
+                <td>EMP001</td>
+                <td>ATT124</td>
+                <td>TASK457</td>
+                <td>HR</td>
+                <td>2026-01-31</td>
+                <td>
+                    <span class="score excellent">92%</span>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+</body>
+</html>

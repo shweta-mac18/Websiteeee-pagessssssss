@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Approve / Reject Leave | HR Portal</title>
+    <link rel="stylesheet" href="{% static 'hr/css/leave_approval.css' %}">
+</head>
+<body>
+
+<header class="top-header">
+    <h2>HR Portal</h2>
+</header>
+
+<section class="container">
+    <h3>Employee Leave Applications</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Leave ID</th>
+                <th>Employee ID</th>
+                <th>Leave Type</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="leaveTable">
+            <!-- Data populated by JS -->
+        </tbody>
+    </table>
+</section>
+
+<script src="{% static 'hr/js/leave_approval.js' %}"></script>
+</body>
+</html>

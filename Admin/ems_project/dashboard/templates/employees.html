@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/employees.css' %}">
+{% endblock %}
+
+{% block content %}
+<h2>Employee Management</h2>
+
+<select id="employeeAction">
+    <option value="">Select Action</option>
+    <option value="add">Add Employee</option>
+    <option value="update">Update Employee</option>
+</select>
+
+<form id="employeeForm">
+    <input type="text" placeholder="Employee Name" required>
+    <input type="email" placeholder="Email" required>
+    <button type="submit">Save</button>
+</form>
+
+<script src="{% static 'js/employees.js' %}"></script>
+{% endblock %}

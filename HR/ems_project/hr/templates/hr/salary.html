@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Generate Salary | HR Portal</title>
+    <link rel="stylesheet" href="{% static 'hr/css/salary.css' %}">
+</head>
+<body>
+
+<header class="header">
+    <h2>HR Portal</h2>
+</header>
+
+<section class="container">
+    <h3>Employee Salary Details</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Salary ID</th>
+                <th>Employee ID</th>
+                <th>Basic</th>
+                <th>HRA</th>
+                <th>DA</th>
+                <th>Bonus</th>
+                <th>Deductions</th>
+                <th>Net Salary</th>
+                <th>Pay Month</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="salaryTable">
+            <!-- JS injects rows -->
+        </tbody>
+    </table>
+</section>
+
+<script src="{% static 'hr/js/salary.js' %}"></script>
+</body>
+</html>

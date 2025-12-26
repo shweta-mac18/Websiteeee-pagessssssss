@@ -1,0 +1,118 @@
+/* ================= THEME ================= */
+:root {
+    --primary: #22b8c7;
+    --bg: #e9fbfd;
+    --card: #ffffff;
+    --text: #1f2937;
+    --border: #e5e7eb;
+
+    --good: #f59e0b;
+    --excellent: #22c55e;
+}
+
+/* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #dff7f9, #ecfdff);
+    padding: 30px;
+    color: var(--text);
+}
+
+/* ================= HEADER ================= */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header h2 {
+    font-size: 26px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.back-btn {
+    text-decoration: none;
+    background: var(--primary);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    opacity: 0.85;
+}
+
+/* ================= TABLE CARD ================= */
+.performance-section {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ================= TABLE ================= */
+.performance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.performance-table thead {
+    background: #f0fdff;
+}
+
+.performance-table th,
+.performance-table td {
+    padding: 16px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.performance-table th {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.performance-table tr {
+    border-bottom: 1px solid var(--border);
+}
+
+.performance-table tbody tr:hover {
+    background: #f8feff;
+}
+
+/* ================= SCORE TAG ================= */
+.score {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.score.good {
+    background: rgba(245,158,11,0.15);
+    color: var(--good);
+}
+
+.score.excellent {
+    background: rgba(34,197,94,0.15);
+    color: var(--excellent);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .performance-table th,
+    .performance-table td {
+        font-size: 12px;
+        padding: 12px;
+    }
+}

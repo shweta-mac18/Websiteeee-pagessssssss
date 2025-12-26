@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="/static/css/department.css">
+{% endblock %}
+
+{% block content %}
+<div class="department-container">
+
+    <div class="department-header">
+        <h2>Department Form</h2>
+        <p>Add or manage department details</p>
+    </div>
+
+    <form id="deptForm" class="department-form">
+
+        <div class="form-group">
+            <label>Department ID</label>
+            <input type="text" value="AUTO123" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Department Name</label>
+            <input type="text" placeholder="Enter department name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Manager ID</label>
+            <input type="text" placeholder="Enter manager ID" required>
+        </div>
+
+        <div class="form-group">
+            <label>Status</label>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="status" required>
+                    Active
+                </label>
+                <label>
+                    <input type="radio" name="status">
+                    Inactive
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" class="save-btn">Save</button>
+
+    </form>
+</div>
+
+<script src="{% static 'js/department.js' %}"></script>
+{% endblock %}

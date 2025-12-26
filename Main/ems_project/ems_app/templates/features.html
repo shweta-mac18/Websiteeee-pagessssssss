@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <div class="hero-content">
+        <!-- LEFT SIDE: TEXT -->
+        <div class="hero-text">
+            <h1>Modern design with Essential Features</h1>
+            <p>Manage your workforce with precision using our integrated HR modules.</p>
+        </div>
+
+        <!-- RIGHT SIDE: IMAGE -->
+        <div class="hero-image">
+            <img src="{% static 'img/contact.svg' %}" alt="EMS Illustration">
+        </div>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <i class="fa-solid fa-calendar-check feature-icon"></i>
+            <h3>Attendance and leave management</h3>
+            <p>Streamline time-tracking with an automated system that captures clock-ins and clock-outs in real-time. Employees can easily request time off through a self-service portal, while managers approve or deny leaves with a single click. This centralized approach eliminates manual spreadsheets and ensures your attendance records are always accurate and audit-ready.</p>
+        </div>
+
+        <div class="feature-card">
+             <i class="fa-solid fa-wallet feature-icon"></i>
+            <h3>Salary management</h3>
+            <p>Simplify your financial operations by automating payroll calculations, tax withholdings, and benefit deductions. The system generates professional payslips automatically, ensuring employees are paid accurately and on time, every month. By integrating directly with attendance data, it minimizes human error and keeps your organization compliant with the latest labor regulations.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-list-check feature-icon"></i>
+            <h3>Task management</h3>
+            <p>Empower your teams to stay organized by creating, assigning, and tracking tasks within a unified workspace. Monitor project progress through visual dashboards that highlight deadlines, priorities, and potential bottlenecks before they happen. This clarity fosters better collaboration and ensures that every team member knows exactly what they need to focus on each day.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-chart-line feature-icon"></i>
+            <h3>Performance management</h3>
+            <p>Transform traditional appraisals into a continuous growth engine using data-driven performance reviews and goal-setting tools. Track Key Performance Indicators (KPIs) and provide real-time feedback to help employees align their individual efforts with company objectives. By documenting achievements and areas for improvement, you can make informed decisions regarding promotions, training, and talent development.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

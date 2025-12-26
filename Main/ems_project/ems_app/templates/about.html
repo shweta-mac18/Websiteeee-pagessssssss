@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="hero" style="background-color: #fff;">
+    <div class="hero-image" style="order: 1;">
+        <img src="{% static 'img/about_illustration.svg' %}" alt="About EMS" style="width: 50%;">
+    </div>
+    <div class="hero-content" style="order: 2; padding-left: 50px;">
+        <h1 style="font-size: 2.5rem; color: #333; margin-bottom: 20px;">Perfect Solution Thriving Online Business</h1>
+        <p style="font-size: 1.1rem; line-height: 1.8; color: #666;">
+            The system will provide secure and centralized control over employee information, 
+            including personal details, attendance, leaves records, performance tracking, 
+            salary management and departmental assignments. EMS helps HR departments focus 
+            more on strategic tasks rather than administrative burden.
+        </p>
+    </div>
+</section>
+{% endblock %}

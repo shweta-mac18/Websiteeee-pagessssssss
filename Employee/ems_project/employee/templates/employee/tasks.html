@@ -1,0 +1,110 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Management</title>
+    <link rel="stylesheet" href="{% static 'employee/css/tasks.css' %}">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="top-header">
+    <h2>Task Management</h2>
+    <a href="/" class="back-btn">⬅ Back to Dashboard</a>
+</header>
+
+<!-- ===== Task Summary Modules ===== -->
+<section class="summary-section">
+    <div class="summary-card total">
+        <h3>Total Tasks</h3>
+        <p>12</p>
+    </div>
+
+    <div class="summary-card pending">
+        <h3>Pending Tasks</h3>
+        <p>5</p>
+    </div>
+
+    <div class="summary-card completed">
+        <h3>Completed Tasks</h3>
+        <p>7</p>
+    </div>
+</section>
+
+<!-- ===== Task Form ===== -->
+<section class="task-container">
+    <form class="task-form">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Task ID</label>
+                <input type="text" value="AUTO-TASK-001" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>Task Title</label>
+                <input type="text" placeholder="Enter task title" required>
+            </div>
+        </div>
+
+        <div class="form-group full">
+            <label>Description</label>
+            <textarea placeholder="Enter task description" required></textarea>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Status</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="status" checked> Pending</label>
+                    <label><input type="radio" name="status"> Progress</label>
+                    <label><input type="radio" name="status"> Completed</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Employee ID</label>
+                <input type="text" placeholder="EMP001" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Manager ID</label>
+                <input type="text" placeholder="MGR001" required>
+            </div>
+
+            <div class="form-group">
+                <label>Start Date</label>
+                <input type="date" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Due Date</label>
+                <input type="date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Completed Date</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <div class="form-group full">
+            <label>Remark</label>
+            <textarea placeholder="Additional remarks..."></textarea>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="save-btn">Save Task</button>
+            <button type="reset" class="reset-btn">Reset</button>
+        </div>
+
+    </form>
+</section>
+
+</body>
+</html>
